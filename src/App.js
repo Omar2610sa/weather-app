@@ -134,7 +134,7 @@ function App() {
             {!loading && !error && (
               <div className="card" dir={direction} style={{
                 width: '100%',
-                backgroundColor: "rgb(28 52 91 /30%)",
+                backgroundColor: "rgb(28 32 31 /60%)",
                 color: 'white',
                 padding: isMobile ? "15px" : isTablet ? "18px" : "20px",
                 borderRadius: "15px",

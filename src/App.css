@@ -62,5 +62,17 @@
 }
 
 body{
-  background-color: #0052d0 !important;
+  background: url(assets/images/13570964394_5187e87bf2_h.jpg) no-repeat center / cover ;
+  position: relative;
+}
+
+::before{
+  position: absolute;
+  content: "";
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.04);
+  z-index: -1;
 }
